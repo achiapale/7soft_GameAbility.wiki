@@ -1,3 +1,5 @@
+![](https://github.com/achiapale/7soft_GameAbility/blob/main/wikiMedia/vahlalla-logoDf.png?raw=true)
+
 ## Introduzione
 **Vahlalla** è un platformer 2D in cui il personaggio, controllato dal giocatore, deve affrontare una serie di ostacoli per arrivare ad un forziere e completare il livello. Nel suo cammino, il protagonista incontra anche diversi fantasmi, che dovrà prontamente schivare al fine di non subire danni. Il gioco è ambientato in una sorta di mondo fantastico che ricorda i vecchi videogames della saga di [Super Mario Bros](https://it.wikipedia.org/wiki/Super_Mario_Bros.), colonna portante della storia videoludica.
 
@@ -6,7 +8,7 @@ Abbiamo tracciato tutto il processo di sviluppo giorno per giorno riportando le 
 ## Linguaggi e software utilizzati
 
 
-Il codice sorgente di Bowler è disponibile su GitHub [cliccando su questo link](https://github.com/andreaorlando333/PCTO-sevenSoft/tree/main/Bowler_BETA).
+Il codice sorgente di Vahlalla è disponibile su GitHub [cliccando su questo link - non cliccateci renderizza a google devo ancora metterlo](https://google.com).
 
 ## Ringraziamenti
 * [Istituto Italiano di Tecnologia](https://www.iit.it/)
