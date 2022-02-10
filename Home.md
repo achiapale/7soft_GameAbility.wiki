@@ -1,2 +1,3 @@
-Benvenuto nella wiki di 7soft!
-**Per iniziare, seleziona una voce:**
+Benvenuto nella wiki di **7Soft**!
+
+Per iniziare, seleziona un'opzione dal **menu "pages" sulla destra**  ➡️
