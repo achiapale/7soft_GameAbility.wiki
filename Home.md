@@ -1,1 +1,2 @@
-Welcome to the 7soft_GameAbility wiki!
+Benvenuto nella wiki di 7soft!
+**Per iniziare, seleziona una voce:**
