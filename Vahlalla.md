@@ -6,7 +6,7 @@
 Abbiamo tracciato tutto il processo di sviluppo giorno per giorno riportando le attività svolte sul [diario di bordo](https://docs.google.com/spreadsheets/d/14ArsGY8T3bnhRGmsYOmyu3HK37DNP6b5b4qqzr7CJMU/edit#gid=0).
 
 ## Linguaggi e software utilizzati
-Il videogame è stato interamente sviluppato con l'ausilio di **Unity 2D**. Il linguaggio di programmazione, quindi, è stato di conseguenza il **C#**.
+Il videogame è stato interamente sviluppato con l'ausilio di **Unity 2D**. Il linguaggio di programmazione, quindi, è stato di conseguenza il **C#**. Per l'interazione con i movimenti del corpo è stata utilizzata la tecnologia **OpenPose**. 
 
 Il codice sorgente di Vahlalla è disponibile su GitHub [cliccando su questo link - non cliccateci renderizza a google devo ancora metterlo](https://google.com).
 
