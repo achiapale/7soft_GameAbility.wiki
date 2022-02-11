@@ -10,7 +10,7 @@ Il videogame è stato interamente sviluppato con l'ausilio di **Unity 2D**. Il l
 
 ![](https://github.com/achiapale/7soft_GameAbility/blob/main/wikiMedia/unity-openPose.png?raw=true)
 
-Il codice sorgente di Vahlalla è disponibile su GitHub [cliccando su questo link - non cliccateci renderizza a google devo ancora metterlo](https://google.com).
+Il codice sorgente di Vahlalla è disponibile su GitHub.
 
 ## Ringraziamenti
 * [Istituto Italiano di Tecnologia](https://www.iit.it/)
