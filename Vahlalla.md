@@ -18,4 +18,4 @@ Il codice sorgente di Vahlalla è disponibile su GitHub [cliccando su questo lin
 * [Università di Genova](https://corsi.unige.it/9273)
 * [Wondertech](http://www.wondertechweb.com/)
 
-*Ringraziamo in particolar modo: Giacinto Barresi, e Giuseppe Gioco. Ringraziamo anche il prof. Piovano e il prof. Conradi per la disponibilità nelle consulenze.*
+*Ringraziamo in particolar modo: Giacinto Barresi e Giuseppe Gioco. Ringraziamo anche il prof. Piovano e il prof. Conradi per la disponibilità nelle consulenze.*
